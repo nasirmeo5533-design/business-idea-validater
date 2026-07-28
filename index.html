@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Idea Validator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #1C1917;
+      --primary-light: #292524;
+      --accent: #A16207;
+      --accent-light: #D97706;
+      --bg: #FAFAF9;
+      --fg: #0C0A09;
+      --muted: #E8ECF0;
+      --border: #D6D3D1;
+      --card-bg: #FFFFFF;
+      --success: #059669;
+      --warning: #D97706;
+      --danger: #DC2626;
+      --info: #2563EB;
+      --shadow: 0 4px 24px rgba(0,0,0,0.04);
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--bg);
+      min-height: 100vh;
+      color: var(--fg);
+      background-image: radial-gradient(ellipse at 20% 30%, rgba(161,98,7,0.03) 0%, transparent 60%),
+                        radial-gradient(ellipse at 80% 70%, rgba(28,25,23,0.02) 0%, transparent 60%);
+    }
+    h1, h2, h3 { font-family: 'Bodoni Moda', serif; font-weight: 600; }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+
+    .header {
+      text-align: center;
+      padding: 40px 0 36px;
+    }
+    .header .logo {
+      width: 56px; height: 56px; border-radius: 16px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 16px; font-weight: 700; color: #fff;
+      font-family: 'Bodoni Moda', serif;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+    .header h1 { font-size: 32px; letter-spacing: -0.5px; }
+    .header p { font-size: 15px; color: #78716C; margin-top: 8px; font-weight: 300; }
+
+    .input-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.04);
+      margin-bottom: 24px;
+      transition: box-shadow 0.3s ease;
+    }
+    .input-card:focus-within { box-shadow: 0 4px 28px rgba(161,98,7,0.06); }
+    .input-card label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: #57534E;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+    .input-row {
+      display: flex;
+      gap: 10px;
+    }
+    .input-row input {
+      flex: 1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-size: 16px;
+      color: var(--fg);
+      font-family: 'Jost', sans-serif;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+    .input-row input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(161,98,7,0.08); }
+    .input-row input::placeholder { color: #A8A29E; }
+    .input-row button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 14px 32px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      font-family: 'Jost', sans-serif;
+      white-space: nowrap;
+      letter-spacing: 0.3px;
+    }
+    .input-row button:hover { background: var(--accent); transform: translateY(-1px); box-shadow: 0 4px 16px rgba(161,98,7,0.2); }
+    .input-row button:disabled { opacity: 0.3; cursor: not-allowed; transform: none; box-shadow: none; }
+    .input-hint { font-size: 12px; color: #A8A29E; margin-top: 8px; font-weight: 300; }
+
+    .examples {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+    .examples button {
+      background: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 12px;
+      color: #57534E;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: 'Jost', sans-serif;
+    }
+    .examples button:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .report-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0,0,0,0.04);
+      overflow: hidden;
+      display: none;
+      animation: slideUp 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .report-card.show { display: block; }
+    @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    .report-header {
+      background: var(--primary);
+      color: #FAFAF9;
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .report-header h2 { font-size: 20px; }
+    .report-header .status-badge {
+      background: rgba(255,255,255,0.1);
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+    .report-header .status-badge.viable { background: rgba(5,150,105,0.2); color: #6EE7B7; }
+    .report-header .status-badge.caution { background: rgba(217,119,6,0.2); color: #FCD34D; }
+    .report-header .status-badge.high-risk { background: rgba(220,38,38,0.2); color: #FCA5A5; }
+
+    .report-body { padding: 28px 32px 32px; }
+
+    .report-meta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .meta-item {
+      background: var(--bg);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      flex: 1;
+      min-width: 140px;
+      border: 1px solid rgba(0,0,0,0.03);
+    }
+    .meta-item .label { font-size: 10px; text-transform: uppercase; letter-spacing: 1.5px; color: #A8A29E; font-weight: 500; }
+    .meta-item .value { font-size: 13px; font-weight: 500; margin-top: 4px; color: var(--fg); }
+    .meta-item .value .bar {
+      display: inline-block;
+      height: 6px;
+      border-radius: 3px;
+      margin-top: 3px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--fg);
+      margin: 24px 0 12px;
+      font-family: 'Bodoni Moda', serif;
+    }
+
+    .factor-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .factor-item {
+      background: var(--bg);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      border: 1px solid rgba(0,0,0,0.03);
+      font-size: 13px;
+    }
+    .factor-item.good { border-left: 3px solid var(--success); }
+    .factor-item.bad { border-left: 3px solid var(--danger); }
+
+    .recommendation {
+      margin-top: 24px;
+      padding: 20px 24px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .recommendation.viable { background: rgba(5,150,105,0.06); border: 1px solid rgba(5,150,105,0.12); }
+    .recommendation.caution { background: rgba(217,119,6,0.06); border: 1px solid rgba(217,119,6,0.12); }
+    .recommendation.high-risk { background: rgba(220,38,38,0.06); border: 1px solid rgba(220,38,38,0.12); }
+    .recommendation strong { font-weight: 600; }
+
+    .no-match {
+      text-align: center;
+      padding: 40px 20px;
+      color: #78716C;
+    }
+    .no-match h3 { font-size: 18px; color: var(--fg); margin-bottom: 8px; }
+
+    .loading-anim {
+      display: none;
+      align-items: center;
+      gap: 10px;
+      padding: 16px;
+      color: #78716C;
+      font-size: 13px;
+      justify-content: center;
+    }
+    .loading-anim.show { display: flex; }
+    .loading-anim .dots span {
+      display: inline-block;
+      width: 6px; height: 6px; background: var(--accent); border-radius: 50%;
+      margin: 0 2px;
+      animation: loadDot 1.2s infinite;
+    }
+    .loading-anim .dots span:nth-child(2) { animation-delay: 0.15s; }
+    .loading-anim .dots span:nth-child(3) { animation-delay: 0.3s; }
+    @keyframes loadDot {
+      0%, 60%, 100% { opacity: 0.15; transform: scale(0.8); }
+      30% { opacity: 1; transform: scale(1.2); }
+    }
+
+    .sidebar-info {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 10;
+    }
+    .info-btn {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--primary); color: #fff;
+      border: none; cursor: pointer;
+      font-size: 14px; font-family: 'Bodoni Moda', serif;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+      transition: all 0.2s ease;
+    }
+    .info-btn:hover { background: var(--accent); transform: scale(1.05); }
+
+    .footer {
+      text-align: center;
+      padding: 32px 0;
+      font-size: 12px;
+      color: #A8A29E;
+    }
+    .footer strong { color: #57534E; font-weight: 500; }
+
+    /* risk colors */
+    .risk-low { color: var(--success); }
+    .risk-medium { color: var(--warning); }
+    .risk-high { color: var(--danger); }
+    .risk-very-high { color: #7C3AED; }
+
+    .competition-bar {
+      display: flex;
+      gap: 3px;
+      margin-top: 4px;
+    }
+    .competition-bar .seg {
+      width: 16px; height: 6px; border-radius: 3px;
+      background: var(--border);
+    }
+    .competition-bar .seg.filled.low { background: var(--success); }
+    .competition-bar .seg.filled.medium { background: var(--warning); }
+    .competition-bar .seg.filled.high { background: var(--danger); }
+    .competition-bar .seg.filled.very-high { background: #7C3AED; }
+
+    @media (max-width: 640px) {
+      .header h1 { font-size: 24px; }
+      .input-card { padding: 20px; }
+      .input-row { flex-direction: column; }
+      .report-body { padding: 20px; }
+      .report-header { flex-direction: column; gap: 10px; text-align: center; }
+      .factor-grid { grid-template-columns: 1fr; }
+      .meta-item { min-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">BIV</div>
+      <h1>Business Idea Validator</h1>
+      <p>Enter any business idea and get a detailed validation report based on industry benchmarks.</p>
+    </div>
+
+    <div class="input-card">
+      <label>Describe your business idea</label>
+      <div class="input-row">
+        <input type="text" id="ideaInput" placeholder="e.g. AI-powered laundry delivery in Karachi" autofocus />
+        <button id="validateBtn">Validate</button>
+      </div>
+      <div class="examples">
+        <button class="ex-btn">AI Automation Agency</button>
+        <button class="ex-btn">Cloud Kitchen in Karachi</button>
+        <button class="ex-btn">EV Charging Station</button>
+        <button class="ex-btn">Online Tutoring Platform</button>
+      </div>
+    </div>
+
+    <div class="loading-anim" id="loadingAnim">
+      <span>Analyzing your idea</span>
+      <span class="dots"><span></span><span></span><span></span></span>
+    </div>
+
+    <div class="report-card" id="reportCard"></div>
+
+    <div class="footer">
+      Built with <strong>OpenCode</strong> — Zero API. Zero Backend. Zero Database.<br/>
+      <span style="font-size:11px;color:#A8A29E;margin-top:4px;display:block;">51 industry benchmarks pre-loaded. Results are for informational purposes.</span>
+    </div>
+  </div>
+
+  <script>
+    const DATA_URL = 'industry-data.json';
+    let industries = [];
+
+    async function loadData() {
+      try {
+        const res = await fetch(DATA_URL);
+        industries = await res.json();
+      } catch (e) {
+        console.warn('Could not load industry data');
+      }
+    }
+
+    const ideaInput = document.getElementById('ideaInput');
+    const validateBtn = document.getElementById('validateBtn');
+    const reportCard = document.getElementById('reportCard');
+    const loadingAnim = document.getElementById('loadingAnim');
+
+    function normalize(text) { return text.toLowerCase().trim().replace(/[^a-z0-9\s]/g,''); }
+    function tokenize(text) { return normalize(text).split(/\s+/).filter(Boolean); }
+
+    function findBestMatch(idea) {
+      if (!industries.length) return null;
+      const tokens = tokenize(idea);
+      let best = null;
+      let bestScore = 0;
+
+      for (const ind of industries) {
+        let score = 0;
+        const allKeywords = [ind.name.toLowerCase(), ...ind.keywords.map(k => k.toLowerCase())];
+
+        for (const kw of allKeywords) {
+          if (idea.toLowerCase().includes(kw) || kw.includes(idea.toLowerCase())) {
+            score += 15;
+          }
+          for (const t of tokens) {
+            if (t.length > 1 && kw.includes(t)) score += 3;
+            if (t.includes(kw) && kw.length > 2) score += 4;
+            if (kw === t) score += 8;
+          }
+        }
+
+        if (score > bestScore) { bestScore = score; best = ind; }
+      }
+
+      return bestScore >= 4 ? best : null;
+    }
+
+    function getRiskColor(risk) {
+      const r = risk.toLowerCase();
+      if (r.includes('very high')) return 'risk-very-high';
+      if (r.includes('high')) return 'risk-high';
+      if (r.includes('medium')) return 'risk-medium';
+      if (r.includes('low')) return 'risk-low';
+      return '';
+    }
+
+    function getCompetitionLevel(level) {
+      const l = level.toLowerCase();
+      if (l.includes('very high')) return { count: 5, filled: 5, cls: 'very-high' };
+      if (l.includes('high')) return { count: 5, filled: 4, cls: 'high' };
+      if (l.includes('medium')) return { count: 5, filled: 3, cls: 'medium' };
+      if (l.includes('low')) return { count: 5, filled: 1, cls: 'low' };
+      return { count: 3, filled: 2, cls: 'medium' };
+    }
+
+    function currencyFormat(num) {
+      if (num >= 10000000) return 'PKR ' + (num / 10000000).toFixed(1) + ' Crore';
+      if (num >= 100000) return 'PKR ' + (num / 100000).toFixed(1) + ' Lakh';
+      if (num >= 1000) return 'PKR ' + (num / 1000).toFixed(0) + ',000';
+      return 'PKR ' + num.toLocaleString();
+    }
+
+    function generateReport(idea, match) {
+      const comp = getCompetitionLevel(match.competition_level);
+      let compBar = '';
+      for (let i = 0; i < comp.count; i++) {
+        compBar += '<span class="seg ' + (i < comp.filled ? 'filled ' + comp.cls : '') + '"></span>';
+      }
+
+      const riskColor = getRiskColor(match.risk_level);
+      let statusClass = 'caution';
+      let statusText = 'Proceed with Caution';
+      let recClass = 'caution';
+      let recText = '';
+
+      const risk = match.risk_level.toLowerCase();
+      const success = match.success_rate_pct;
+
+      if (risk.includes('low') && success >= 50) {
+        statusClass = 'viable';
+        statusText = 'Viable Opportunity';
+        recClass = 'viable';
+        recText = 'This idea falls into a low-risk category with a strong success rate. With proper execution and focus on the key success factors below, this venture has strong potential. Start lean, validate quickly, and scale gradually.';
+      } else if (risk.includes('very high') || (risk.includes('high') && success < 30)) {
+        statusClass = 'high-risk';
+        statusText = 'High Risk';
+        recClass = 'high-risk';
+        recText = 'This is a high-risk venture with significant challenges. Success requires substantial capital, differentiation, and a well-planned go-to-market strategy. Consider validating demand with a minimal viable offer before committing significant resources.';
+      } else {
+        recText = 'This idea has moderate potential but comes with notable risks. Focus on differentiation and strong execution of the success factors listed below. A phased approach with clear milestones is recommended.';
+      }
+
+      let html = '<div class="report-header">';
+      html += '<div><h2>' + match.name + '</h2></div>';
+      html += '<div class="status-badge ' + statusClass + '">' + statusText + '</div>';
+      html += '</div>';
+
+      html += '<div class="report-body">';
+
+      // Meta grid
+      html += '<div class="report-meta">';
+      html += '<div class="meta-item"><div class="label">Market Size</div><div class="value">' + match.market_size_local + '</div></div>';
+      html += '<div class="meta-item"><div class="label">Startup Cost</div><div class="value">' + currencyFormat(match.startup_cost_min_pkr) + ' — ' + currencyFormat(match.startup_cost_max_pkr) + '</div></div>';
+      html += '<div class="meta-item"><div class="label">Competition</div><div class="value">' + match.competition_level + '<div class="competition-bar">' + compBar + '</div></div></div>';
+      html += '<div class="meta-item"><div class="label">Success Rate</div><div class="value">' + match.success_rate_pct + '%</div></div>';
+      html += '<div class="meta-item"><div class="label">Timeline</div><div class="value">' + match.estimated_timeline + '</div></div>';
+      html += '<div class="meta-item"><div class="label">Risk Level</div><div class="value ' + riskColor + '">' + match.risk_level + '</div></div>';
+      html += '</div>';
+
+      // Success factors
+      html += '<div class="section-title">Key Success Factors</div>';
+      html += '<div class="factor-grid">';
+      for (const f of match.key_success_factors) {
+        html += '<div class="factor-item good">' + f + '</div>';
+      }
+      html += '</div>';
+
+      // Failure risks
+      if (match.common_failure_risks && match.common_failure_risks.length) {
+        html += '<div class="section-title">Common Failure Risks</div>';
+        html += '<div class="factor-grid">';
+        for (const f of match.common_failure_risks) {
+          html += '<div class="factor-item bad">' + f + '</div>';
+        }
+        html += '</div>';
+      }
+
+      // Recommendation
+      html += '<div class="recommendation ' + recClass + '"><strong>Recommendation:</strong> ' + recText + '</div>';
+
+      html += '</div>';
+
+      return html;
+    }
+
+    function showNoMatch(idea) {
+      return '<div class="report-header"><h2>No Direct Match Found</h2></div>' +
+        '<div class="report-body"><div class="no-match">' +
+        '<h3>We could not categorize "' + idea + '"</h3>' +
+        '<p style="color:#A8A29E;font-size:14px;margin-top:8px;">Try a more specific business type, like "AI Automation Agency" or "Cloud Kitchen in Karachi".</p>' +
+        '<div style="margin-top:20px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">' +
+        ['AI Automation Agency', 'Cloud Kitchen', 'EV Charging Station', 'Tiffin Service', 'SaaS Product'].map(s =>
+          '<button class="ex-btn" style="background:#E8ECF0;border:1px solid #D6D3D1;border-radius:20px;padding:6px 16px;font-size:12px;color:#57534E;cursor:pointer;font-family:Jost,sans-serif;">' + s + '</button>'
+        ).join('') +
+        '</div></div></div>';
+    }
+
+    async function validate() {
+      const idea = ideaInput.value.trim();
+      if (!idea || !industries.length) return;
+
+      validateBtn.disabled = true;
+      reportCard.classList.remove('show');
+      reportCard.innerHTML = '';
+      loadingAnim.classList.add('show');
+
+      await new Promise(r => setTimeout(r, 800 + Math.random() * 700));
+
+      loadingAnim.classList.remove('show');
+
+      const match = findBestMatch(idea);
+      if (match) {
+        reportCard.innerHTML = generateReport(idea, match);
+      } else {
+        reportCard.innerHTML = showNoMatch(idea);
+      }
+
+      reportCard.classList.add('show');
+      reportCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      validateBtn.disabled = false;
+    }
+
+    validateBtn.addEventListener('click', validate);
+    ideaInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') validate(); });
+
+    document.querySelectorAll('.ex-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ideaInput.value = btn.textContent;
+        validate();
+      });
+    });
+
+    loadData();
+  </script>
+</body>
+</html>

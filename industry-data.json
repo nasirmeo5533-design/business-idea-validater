@@ -1,0 +1,1433 @@
+[
+  {
+    "id": 1,
+    "name": "E-Commerce Store",
+    "keywords": [
+      "ecommerce",
+      "online store",
+      "shopify",
+      "dropshipping",
+      "online shopping"
+    ],
+    "market_size_local": "PKR 50B+",
+    "startup_cost_min_pkr": 50000,
+    "startup_cost_max_pkr": 500000,
+    "competition_level": "High",
+    "success_rate_pct": 25,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Product selection",
+      "Marketing strategy",
+      "Customer service"
+    ],
+    "common_failure_risks": [
+      "Inventory management",
+      "High competition"
+    ],
+    "description": "Selling products online through your own store or marketplace"
+  },
+  {
+    "id": 2,
+    "name": "Food Delivery Service",
+    "keywords": [
+      "food delivery",
+      "restaurant",
+      "meal prep",
+      "cloud kitchen",
+      "tiffin"
+    ],
+    "market_size_local": "PKR 20B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "High",
+    "success_rate_pct": 35,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Food quality",
+      "Delivery speed",
+      "Pricing"
+    ],
+    "common_failure_risks": [
+      "Margins",
+      "Kitchen management",
+      "Marketing"
+    ],
+    "description": "Preparing and delivering food to customers"
+  },
+  {
+    "id": 3,
+    "name": "AI Automation Agency",
+    "keywords": [
+      "ai automation",
+      "ai agency",
+      "automation service",
+      "business automation",
+      "ai consulting"
+    ],
+    "market_size_local": "PKR 5B+",
+    "startup_cost_min_pkr": 30000,
+    "startup_cost_max_pkr": 200000,
+    "competition_level": "Medium",
+    "success_rate_pct": 60,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Technical skills",
+      "Niche focus",
+      "Case studies"
+    ],
+    "common_failure_risks": [
+      "Pricing too low",
+      "Scope creep"
+    ],
+    "description": "Helping businesses automate workflows using AI tools and agents"
+  },
+  {
+    "id": 4,
+    "name": "Digital Marketing Agency",
+    "keywords": [
+      "marketing agency",
+      "social media marketing",
+      "meta ads",
+      "seo agency",
+      "digital agency"
+    ],
+    "market_size_local": "PKR 15B+",
+    "startup_cost_min_pkr": 50000,
+    "startup_cost_max_pkr": 300000,
+    "competition_level": "High",
+    "success_rate_pct": 40,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Client results",
+      "Niche expertise",
+      "Portfolio"
+    ],
+    "common_failure_risks": [
+      "Undercharging",
+      "Client retention"
+    ],
+    "description": "Managing ads, social media, and SEO for businesses"
+  },
+  {
+    "id": 5,
+    "name": "E-Commerce Brand (D2C)",
+    "keywords": [
+      "direct to consumer",
+      "d2c brand",
+      "own brand",
+      "private label",
+      "product brand"
+    ],
+    "market_size_local": "PKR 10B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 35,
+    "estimated_timeline": "6-12 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Product quality",
+      "Branding",
+      "Distribution"
+    ],
+    "common_failure_risks": [
+      "Supply chain",
+      "Cash flow"
+    ],
+    "description": "Creating and selling your own branded products online"
+  },
+  {
+    "id": 6,
+    "name": "Mobile App Startup",
+    "keywords": [
+      "mobile app",
+      "app development",
+      "ios app",
+      "android app",
+      "startup app"
+    ],
+    "market_size_local": "PKR 30B+",
+    "startup_cost_min_pkr": 500000,
+    "startup_cost_max_pkr": 3000000,
+    "competition_level": "High",
+    "success_rate_pct": 15,
+    "estimated_timeline": "6-18 months",
+    "risk_level": "Very High",
+    "key_success_factors": [
+      "Problem fit",
+      "User acquisition",
+      "Monetization"
+    ],
+    "common_failure_risks": [
+      "No market need",
+      "Running out of cash"
+    ],
+    "description": "Building a mobile application to solve a specific problem"
+  },
+  {
+    "id": 7,
+    "name": "Freelancing Career (Tech)",
+    "keywords": [
+      "freelancer",
+      "freelancing",
+      "web developer",
+      "designer",
+      "writer"
+    ],
+    "market_size_local": "PKR 5B+",
+    "startup_cost_min_pkr": 0,
+    "startup_cost_max_pkr": 50000,
+    "competition_level": "High",
+    "success_rate_pct": 60,
+    "estimated_timeline": "1-3 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Skill level",
+      "Profile building",
+      "Client communication"
+    ],
+    "common_failure_risks": [
+      "Inconsistent income",
+      "Platform dependency"
+    ],
+    "description": "Offering your skills as a freelancer on platforms like Upwork or Fiverr"
+  },
+  {
+    "id": 8,
+    "name": "Cloud Kitchen",
+    "keywords": [
+      "cloud kitchen",
+      "ghost kitchen",
+      "dark kitchen",
+      "virtual restaurant",
+      "takeaway only"
+    ],
+    "market_size_local": "PKR 8B+",
+    "startup_cost_min_pkr": 300000,
+    "startup_cost_max_pkr": 1500000,
+    "competition_level": "Medium",
+    "success_rate_pct": 40,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Menu differentiation",
+      "Delivery optimization",
+      "Reviews"
+    ],
+    "common_failure_risks": [
+      "Low order volume",
+      "High commission fees"
+    ],
+    "description": "Restaurant without dining area, delivery-only model"
+  },
+  {
+    "id": 9,
+    "name": "Tutoring & Online Education",
+    "keywords": [
+      "tutoring",
+      "online teaching",
+      "tuition",
+      "coaching",
+      "education platform"
+    ],
+    "market_size_local": "PKR 25B+",
+    "startup_cost_min_pkr": 10000,
+    "startup_cost_max_pkr": 200000,
+    "competition_level": "High",
+    "success_rate_pct": 55,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Subject expertise",
+      "Teaching quality",
+      "Student results"
+    ],
+    "common_failure_risks": [
+      "Scaling difficulty",
+      "Seasonal demand"
+    ],
+    "description": "Teaching students online or in-person in specific subjects"
+  },
+  {
+    "id": 10,
+    "name": "Boutique Fitness Studio",
+    "keywords": [
+      "gym",
+      "fitness studio",
+      "yoga studio",
+      "pilates",
+      "personal training"
+    ],
+    "market_size_local": "PKR 3B+",
+    "startup_cost_min_pkr": 500000,
+    "startup_cost_max_pkr": 2000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 45,
+    "estimated_timeline": "6-12 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Location",
+      "Trainer quality",
+      "Community building"
+    ],
+    "common_failure_risks": [
+      "High rent",
+      "Member retention"
+    ],
+    "description": "Specialized fitness studio offering classes and personal training"
+  },
+  {
+    "id": 11,
+    "name": "SaaS Product",
+    "keywords": [
+      "saas",
+      "software",
+      "subscription software",
+      "cloud software",
+      "b2b software"
+    ],
+    "market_size_local": "PKR 15B+",
+    "startup_cost_min_pkr": 1000000,
+    "startup_cost_max_pkr": 5000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 20,
+    "estimated_timeline": "12-24 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Problem solving",
+      "Product market fit",
+      "Sales strategy"
+    ],
+    "common_failure_risks": [
+      "Complex build",
+      "Customer acquisition cost"
+    ],
+    "description": "Subscription-based software solving a specific business problem"
+  },
+  {
+    "id": 12,
+    "name": "Content Creation (YouTube/Podcast)",
+    "keywords": [
+      "youtube",
+      "content creator",
+      "podcast",
+      "blogger",
+      "influencer"
+    ],
+    "market_size_local": "PKR 5B+",
+    "startup_cost_min_pkr": 0,
+    "startup_cost_max_pkr": 100000,
+    "competition_level": "Very High",
+    "success_rate_pct": 10,
+    "estimated_timeline": "6-18 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Content quality",
+      "Consistency",
+      "Niche selection"
+    ],
+    "common_failure_risks": [
+      "Monetization delay",
+      "Algorithm changes"
+    ],
+    "description": "Creating video, audio, or written content for an audience"
+  },
+  {
+    "id": 13,
+    "name": "Local Grocery Delivery",
+    "keywords": [
+      "grocery delivery",
+      "kiryana",
+      "vegetables delivery",
+      "milk delivery",
+      "daily essentials"
+    ],
+    "market_size_local": "PKR 10B+",
+    "startup_cost_min_pkr": 50000,
+    "startup_cost_max_pkr": 300000,
+    "competition_level": "High",
+    "success_rate_pct": 45,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Inventory management",
+      "Delivery speed",
+      "Trust"
+    ],
+    "common_failure_risks": [
+      "Thin margins",
+      "Logistics"
+    ],
+    "description": "Delivering groceries and daily essentials to local customers"
+  },
+  {
+    "id": 14,
+    "name": "Beauty & Salon Services",
+    "keywords": [
+      "salon",
+      "beauty parlor",
+      "makeup artist",
+      "nail artist",
+      "hair stylist"
+    ],
+    "market_size_local": "PKR 8B+",
+    "startup_cost_min_pkr": 100000,
+    "startup_cost_max_pkr": 800000,
+    "competition_level": "Medium",
+    "success_rate_pct": 50,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Skill level",
+      "Location",
+      "Customer experience"
+    ],
+    "common_failure_risks": [
+      "Staff retention",
+      "Seasonal dips"
+    ],
+    "description": "Providing beauty, hair, and skincare services to clients"
+  },
+  {
+    "id": 15,
+    "name": "Real Estate Agency",
+    "keywords": [
+      "real estate",
+      "property dealer",
+      "realtor",
+      "property agent",
+      "estate agent"
+    ],
+    "market_size_local": "PKR 50B+",
+    "startup_cost_min_pkr": 100000,
+    "startup_cost_max_pkr": 500000,
+    "competition_level": "Very High",
+    "success_rate_pct": 30,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Local knowledge",
+      "Network",
+      "Trust"
+    ],
+    "common_failure_risks": [
+      "Market cycles",
+      "Inconsistent commissions"
+    ],
+    "description": "Buying, selling, and renting properties for clients"
+  },
+  {
+    "id": 16,
+    "name": "EV Charging Station",
+    "keywords": [
+      "ev charging",
+      "electric vehicle",
+      "charging station",
+      "ev station",
+      "electric car"
+    ],
+    "market_size_local": "PKR 2B+",
+    "startup_cost_min_pkr": 1000000,
+    "startup_cost_max_pkr": 5000000,
+    "competition_level": "Low",
+    "success_rate_pct": 60,
+    "estimated_timeline": "6-12 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Location",
+      "Charging speed",
+      "Partnerships"
+    ],
+    "common_failure_risks": [
+      "Low EV adoption",
+      "Infrastructure cost"
+    ],
+    "description": "Setting up electric vehicle charging points for public use"
+  },
+  {
+    "id": 17,
+    "name": "Organic Farming",
+    "keywords": [
+      "organic farming",
+      "farm",
+      "agriculture",
+      "vegetable farming",
+      "poultry farm"
+    ],
+    "market_size_local": "PKR 5B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "Low",
+    "success_rate_pct": 55,
+    "estimated_timeline": "6-18 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Land quality",
+      "Water access",
+      "Supply chain"
+    ],
+    "common_failure_risks": [
+      "Weather dependency",
+      "Pests"
+    ],
+    "description": "Growing organic produce or raising livestock for local markets"
+  },
+  {
+    "id": 18,
+    "name": "Home Cleaning Service",
+    "keywords": [
+      "cleaning service",
+      "home cleaning",
+      "maid service",
+      "deep cleaning",
+      "office cleaning"
+    ],
+    "market_size_local": "PKR 3B+",
+    "startup_cost_min_pkr": 30000,
+    "startup_cost_max_pkr": 200000,
+    "competition_level": "Medium",
+    "success_rate_pct": 55,
+    "estimated_timeline": "1-3 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Reliability",
+      "Service quality",
+      "Scheduling"
+    ],
+    "common_failure_risks": [
+      "Staff turnover",
+      "Seasonal demand"
+    ],
+    "description": "Professional home and office cleaning services"
+  },
+  {
+    "id": 19,
+    "name": "Co-Working Space",
+    "keywords": [
+      "coworking",
+      "shared office",
+      "workspace",
+      "business center",
+      "hot desk"
+    ],
+    "market_size_local": "PKR 4B+",
+    "startup_cost_min_pkr": 1000000,
+    "startup_cost_max_pkr": 5000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 40,
+    "estimated_timeline": "6-12 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Location",
+      "Amenities",
+      "Community"
+    ],
+    "common_failure_risks": [
+      "Low occupancy",
+      "High overhead"
+    ],
+    "description": "Shared office space for freelancers, startups, and remote workers"
+  },
+  {
+    "id": 20,
+    "name": "Event Management",
+    "keywords": [
+      "event management",
+      "event planner",
+      "wedding planner",
+      "corporate events",
+      "party planning"
+    ],
+    "market_size_local": "PKR 6B+",
+    "startup_cost_min_pkr": 100000,
+    "startup_cost_max_pkr": 500000,
+    "competition_level": "High",
+    "success_rate_pct": 35,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Creativity",
+      "Vendor network",
+      "Execution"
+    ],
+    "common_failure_risks": [
+      "Seasonal",
+      "Client expectations"
+    ],
+    "description": "Planning and executing events, weddings, and corporate gatherings"
+  },
+  {
+    "id": 21,
+    "name": "Clothing Brand",
+    "keywords": [
+      "clothing brand",
+      "apparel",
+      "fashion brand",
+      "streetwear",
+      "garment business"
+    ],
+    "market_size_local": "PKR 15B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "High",
+    "success_rate_pct": 30,
+    "estimated_timeline": "3-9 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Design quality",
+      "Manufacturing",
+      "Branding"
+    ],
+    "common_failure_risks": [
+      "Inventory risk",
+      "Trend dependency"
+    ],
+    "description": "Designing and selling your own clothing line"
+  },
+  {
+    "id": 22,
+    "name": "Photography/Videography",
+    "keywords": [
+      "photography",
+      "videography",
+      "photographer",
+      "video production",
+      "photo studio"
+    ],
+    "market_size_local": "PKR 3B+",
+    "startup_cost_min_pkr": 100000,
+    "startup_cost_max_pkr": 500000,
+    "competition_level": "High",
+    "success_rate_pct": 40,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Portfolio",
+      "Equipment",
+      "Editing skills"
+    ],
+    "common_failure_risks": [
+      "Pricing pressure",
+      "Inconsistent work"
+    ],
+    "description": "Professional photography and video services for events and brands"
+  },
+  {
+    "id": 23,
+    "name": "Pharmacy/Medical Store",
+    "keywords": [
+      "pharmacy",
+      "medical store",
+      "medicine store",
+      "chemist",
+      "drug store"
+    ],
+    "market_size_local": "PKR 20B+",
+    "startup_cost_min_pkr": 300000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 65,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Location",
+      "Licensing",
+      "Inventory management"
+    ],
+    "common_failure_risks": [
+      "Regulation changes",
+      "Expiry management"
+    ],
+    "description": "Retail pharmacy selling medicines and healthcare products"
+  },
+  {
+    "id": 24,
+    "name": "IT Services & Consulting",
+    "keywords": [
+      "it services",
+      "it consulting",
+      "software house",
+      "web development",
+      "app development company"
+    ],
+    "market_size_local": "PKR 25B+",
+    "startup_cost_min_pkr": 100000,
+    "startup_cost_max_pkr": 500000,
+    "competition_level": "High",
+    "success_rate_pct": 45,
+    "estimated_timeline": "2-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Technical talent",
+      "Client acquisition",
+      "Project management"
+    ],
+    "common_failure_risks": [
+      "Scope creep",
+      "Talent retention"
+    ],
+    "description": "Providing software development and IT consulting services"
+  },
+  {
+    "id": 25,
+    "name": "Day Care / Preschool",
+    "keywords": [
+      "daycare",
+      "preschool",
+      "childcare",
+      "playschool",
+      "nursery school"
+    ],
+    "market_size_local": "PKR 3B+",
+    "startup_cost_min_pkr": 300000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 60,
+    "estimated_timeline": "4-8 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Location",
+      "Staff quality",
+      "Safety standards"
+    ],
+    "common_failure_risks": [
+      "Regulatory compliance",
+      "Enrollment dips"
+    ],
+    "description": "Childcare and early education center for young children"
+  },
+  {
+    "id": 26,
+    "name": "Logistics & Courier Service",
+    "keywords": [
+      "logistics",
+      "courier",
+      "delivery service",
+      "shipping",
+      "transport company"
+    ],
+    "market_size_local": "PKR 30B+",
+    "startup_cost_min_pkr": 500000,
+    "startup_cost_max_pkr": 2000000,
+    "competition_level": "High",
+    "success_rate_pct": 40,
+    "estimated_timeline": "6-12 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Fleet management",
+      "Route optimization",
+      "Tracking"
+    ],
+    "common_failure_risks": [
+      "Fuel costs",
+      "Driver management"
+    ],
+    "description": "Package delivery, courier, and logistics services"
+  },
+  {
+    "id": 27,
+    "name": "Print on Demand",
+    "keywords": [
+      "print on demand",
+      "pod",
+      "custom printing",
+      "t-shirt printing",
+      "merchandise"
+    ],
+    "market_size_local": "PKR 2B+",
+    "startup_cost_min_pkr": 10000,
+    "startup_cost_max_pkr": 100000,
+    "competition_level": "Medium",
+    "success_rate_pct": 35,
+    "estimated_timeline": "1-3 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Design quality",
+      "Niche targeting",
+      "Platform selection"
+    ],
+    "common_failure_risks": [
+      "Thin margins",
+      "Shipping times"
+    ],
+    "description": "Selling custom-designed products that are printed on demand"
+  },
+  {
+    "id": 28,
+    "name": "Consulting (Business/Strategy)",
+    "keywords": [
+      "consulting",
+      "business consultant",
+      "strategy consultant",
+      "management consulting",
+      "advisory"
+    ],
+    "market_size_local": "PKR 5B+",
+    "startup_cost_min_pkr": 50000,
+    "startup_cost_max_pkr": 300000,
+    "competition_level": "Medium",
+    "success_rate_pct": 55,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Industry expertise",
+      "Network",
+      "Case studies"
+    ],
+    "common_failure_risks": [
+      "Client dependency",
+      "Scaling"
+    ],
+    "description": "Providing expert business advice and strategy to companies"
+  },
+  {
+    "id": 29,
+    "name": "Pet Care Services",
+    "keywords": [
+      "pet care",
+      "pet grooming",
+      "dog walking",
+      "pet sitting",
+      "veterinary"
+    ],
+    "market_size_local": "PKR 1B+",
+    "startup_cost_min_pkr": 50000,
+    "startup_cost_max_pkr": 300000,
+    "competition_level": "Low",
+    "success_rate_pct": 65,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Location",
+      "Certification",
+      "Customer trust"
+    ],
+    "common_failure_risks": [
+      "Seasonal",
+      "Liability concerns"
+    ],
+    "description": "Pet grooming, boarding, walking, and care services"
+  },
+  {
+    "id": 30,
+    "name": "Rental Business (Equipment/Furniture)",
+    "keywords": [
+      "rental",
+      "rental business",
+      "equipment rental",
+      "furniture rental",
+      "party rental"
+    ],
+    "market_size_local": "PKR 3B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 50,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Inventory management",
+      "Maintenance",
+      "Delivery"
+    ],
+    "common_failure_risks": [
+      "Damage costs",
+      "Storage"
+    ],
+    "description": "Renting out equipment, furniture, or party supplies"
+  },
+  {
+    "id": 31,
+    "name": "Subscription Box Service",
+    "keywords": [
+      "subscription box",
+      "monthly box",
+      "curated box",
+      "subscription service",
+      "box delivery"
+    ],
+    "market_size_local": "PKR 1B+",
+    "startup_cost_min_pkr": 100000,
+    "startup_cost_max_pkr": 500000,
+    "competition_level": "Low",
+    "success_rate_pct": 40,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Curation quality",
+      "Logistics",
+      "Retention"
+    ],
+    "common_failure_risks": [
+      "Churn rate",
+      "Sourcing costs"
+    ],
+    "description": "Curated subscription boxes delivered monthly to customers"
+  },
+  {
+    "id": 32,
+    "name": "Used Car Dealership",
+    "keywords": [
+      "used cars",
+      "car dealership",
+      "pre-owned cars",
+      "auto trader",
+      "car resale"
+    ],
+    "market_size_local": "PKR 50B+",
+    "startup_cost_min_pkr": 1000000,
+    "startup_cost_max_pkr": 5000000,
+    "competition_level": "High",
+    "success_rate_pct": 35,
+    "estimated_timeline": "3-9 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Vehicle inspection",
+      "Pricing",
+      "Trust"
+    ],
+    "common_failure_risks": [
+      "Inventory cost",
+      "Market fluctuation"
+    ],
+    "description": "Buying and selling pre-owned vehicles"
+  },
+  {
+    "id": 33,
+    "name": "Meal Prep Service",
+    "keywords": [
+      "meal prep",
+      "ready to eat",
+      "home cooked",
+      "meal plan",
+      "diet plan"
+    ],
+    "market_size_local": "PKR 2B+",
+    "startup_cost_min_pkr": 100000,
+    "startup_cost_max_pkr": 500000,
+    "competition_level": "Medium",
+    "success_rate_pct": 45,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Menu variety",
+      "Nutrition quality",
+      "Packaging"
+    ],
+    "common_failure_risks": [
+      "Margins",
+      "Kitchen compliance"
+    ],
+    "description": "Pre-prepared healthy meals delivered to customers on subscription"
+  },
+  {
+    "id": 34,
+    "name": "Bookkeeping/Accounting Service",
+    "keywords": [
+      "accounting",
+      "bookkeeping",
+      "tax filing",
+      "accounts service",
+      "financial consulting"
+    ],
+    "market_size_local": "PKR 4B+",
+    "startup_cost_min_pkr": 50000,
+    "startup_cost_max_pkr": 200000,
+    "competition_level": "Medium",
+    "success_rate_pct": 60,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Certification",
+      "Software knowledge",
+      "Client trust"
+    ],
+    "common_failure_risks": [
+      "Seasonal workload",
+      "Compliance"
+    ],
+    "description": "Professional bookkeeping, accounting, and tax services for businesses"
+  },
+  {
+    "id": 35,
+    "name": "Tiffin Service",
+    "keywords": [
+      "tiffin",
+      "home food",
+      "lunch delivery",
+      "home cooked food",
+      "dabba service"
+    ],
+    "market_size_local": "PKR 2B+",
+    "startup_cost_min_pkr": 20000,
+    "startup_cost_max_pkr": 100000,
+    "competition_level": "Medium",
+    "success_rate_pct": 55,
+    "estimated_timeline": "1-2 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Food quality",
+      "Timeliness",
+      "Hygiene"
+    ],
+    "common_failure_risks": [
+      "Low margins",
+      "Delivery consistency"
+    ],
+    "description": "Home-cooked meal delivery service for offices and homes"
+  },
+  {
+    "id": 36,
+    "name": "Digital Products (Templates/Notion)",
+    "keywords": [
+      "digital products",
+      "templates",
+      "notion templates",
+      "canva templates",
+      "digital download"
+    ],
+    "market_size_local": "PKR 500M+",
+    "startup_cost_min_pkr": 0,
+    "startup_cost_max_pkr": 50000,
+    "competition_level": "Medium",
+    "success_rate_pct": 40,
+    "estimated_timeline": "1-2 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Design quality",
+      "Platform",
+      "Niche"
+    ],
+    "common_failure_risks": [
+      "Piracy",
+      "Market saturation"
+    ],
+    "description": "Creating and selling digital templates and downloads"
+  },
+  {
+    "id": 37,
+    "name": "Cafe / Coffee Shop",
+    "keywords": [
+      "cafe",
+      "coffee shop",
+      "bakery",
+      "restaurant",
+      "fast food"
+    ],
+    "market_size_local": "PKR 10B+",
+    "startup_cost_min_pkr": 500000,
+    "startup_cost_max_pkr": 3000000,
+    "competition_level": "Very High",
+    "success_rate_pct": 25,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Very High",
+    "key_success_factors": [
+      "Location",
+      "Ambiance",
+      "Menu quality"
+    ],
+    "common_failure_risks": [
+      "High rent",
+      "Cash flow",
+      "Staff"
+    ],
+    "description": "A cafe, restaurant, or food outlet serving customers on-site"
+  },
+  {
+    "id": 38,
+    "name": "Martial Arts / Self Defense Academy",
+    "keywords": [
+      "martial arts",
+      "self defense",
+      "karate",
+      "boxing",
+      "mma academy"
+    ],
+    "market_size_local": "PKR 500M+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 800000,
+    "competition_level": "Low",
+    "success_rate_pct": 55,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Instructor quality",
+      "Facility",
+      "Community"
+    ],
+    "common_failure_risks": [
+      "Member retention",
+      "Injury liability"
+    ],
+    "description": "Teaching martial arts, self-defense, or boxing classes"
+  },
+  {
+    "id": 39,
+    "name": "Handmade Crafts Business",
+    "keywords": [
+      "handmade",
+      "crafts",
+      "gift items",
+      "artisan",
+      "home decor"
+    ],
+    "market_size_local": "PKR 2B+",
+    "startup_cost_min_pkr": 10000,
+    "startup_cost_max_pkr": 100000,
+    "competition_level": "Medium",
+    "success_rate_pct": 45,
+    "estimated_timeline": "1-3 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Craft quality",
+      "Product photography",
+      "Online presence"
+    ],
+    "common_failure_risks": [
+      "Scalability",
+      "Price competition"
+    ],
+    "description": "Creating and selling handmade crafts, decor, and gift items"
+  },
+  {
+    "id": 40,
+    "name": "Recycling Business",
+    "keywords": [
+      "recycling",
+      "waste management",
+      "scrap",
+      "plastic recycling",
+      "paper recycling"
+    ],
+    "market_size_local": "PKR 5B+",
+    "startup_cost_min_pkr": 500000,
+    "startup_cost_max_pkr": 3000000,
+    "competition_level": "Low",
+    "success_rate_pct": 50,
+    "estimated_timeline": "6-12 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Sourcing",
+      "Processing tech",
+      "Buyer network"
+    ],
+    "common_failure_risks": [
+      "Regulation",
+      "Price volatility"
+    ],
+    "description": "Collecting, processing, and selling recycled materials"
+  },
+  {
+    "id": 41,
+    "name": "Travel Agency / Tour Operator",
+    "keywords": [
+      "travel agency",
+      "tour operator",
+      "travel booking",
+      "hajj umrah",
+      "tourism"
+    ],
+    "market_size_local": "PKR 8B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "High",
+    "success_rate_pct": 30,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Partner network",
+      "Customer service",
+      "Pricing"
+    ],
+    "common_failure_risks": [
+      "Seasonality",
+      "Online competition"
+    ],
+    "description": "Arranging travel packages, tours, and bookings for clients"
+  },
+  {
+    "id": 42,
+    "name": "Marketing Agency (Niche)",
+    "keywords": [
+      "niche marketing",
+      "specialized agency",
+      "industry specific",
+      "b2b marketing",
+      "local marketing"
+    ],
+    "market_size_local": "PKR 3B+",
+    "startup_cost_min_pkr": 50000,
+    "startup_cost_max_pkr": 200000,
+    "competition_level": "Low",
+    "success_rate_pct": 65,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Niche expertise",
+      "Results driven",
+      "Referrals"
+    ],
+    "common_failure_risks": [
+      "Too niche",
+      "Scaling"
+    ],
+    "description": "Focused marketing agency serving a specific industry or vertical"
+  },
+  {
+    "id": 43,
+    "name": "Laundry / Dry Cleaning",
+    "keywords": [
+      "laundry",
+      "dry cleaning",
+      "laundry service",
+      "wash and fold",
+      "dryclean"
+    ],
+    "market_size_local": "PKR 2B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 800000,
+    "competition_level": "Medium",
+    "success_rate_pct": 55,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Location",
+      "Quality control",
+      "Pickup/delivery"
+    ],
+    "common_failure_risks": [
+      "Equipment cost",
+      "Seasonal dips"
+    ],
+    "description": "Laundry pickup, washing, and dry cleaning service"
+  },
+  {
+    "id": 44,
+    "name": "Subscription Learning Platform",
+    "keywords": [
+      "learning platform",
+      "online courses",
+      "elearning",
+      "skill development",
+      "edtech"
+    ],
+    "market_size_local": "PKR 5B+",
+    "startup_cost_min_pkr": 500000,
+    "startup_cost_max_pkr": 3000000,
+    "competition_level": "High",
+    "success_rate_pct": 25,
+    "estimated_timeline": "6-12 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Content quality",
+      "Instructor network",
+      "Platform UX"
+    ],
+    "common_failure_risks": [
+      "Content production cost",
+      "User retention"
+    ],
+    "description": "Paid subscription platform offering courses and skill development"
+  },
+  {
+    "id": 45,
+    "name": "Health & Wellness Coaching",
+    "keywords": [
+      "health coach",
+      "wellness",
+      "nutritionist",
+      "fitness coach",
+      "life coach"
+    ],
+    "market_size_local": "PKR 1B+",
+    "startup_cost_min_pkr": 10000,
+    "startup_cost_max_pkr": 100000,
+    "competition_level": "Medium",
+    "success_rate_pct": 40,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Certification",
+      "Personal brand",
+      "Client results"
+    ],
+    "common_failure_risks": [
+      "Client acquisition",
+      "Income inconsistency"
+    ],
+    "description": "One-on-one or group coaching for health, fitness, and wellness goals"
+  },
+  {
+    "id": 46,
+    "name": "Hostel / PG Accommodation",
+    "keywords": [
+      "hostel",
+      "pg accommodation",
+      "paying guest",
+      "student housing",
+      "shared accommodation"
+    ],
+    "market_size_local": "PKR 3B+",
+    "startup_cost_min_pkr": 500000,
+    "startup_cost_max_pkr": 2000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 60,
+    "estimated_timeline": "3-6 months",
+    "risk_level": "Medium",
+    "key_success_factors": [
+      "Location",
+      "Amenities",
+      "Safety"
+    ],
+    "common_failure_risks": [
+      "Occupancy rate",
+      "Property issues"
+    ],
+    "description": "Shared accommodation for students and working professionals"
+  },
+  {
+    "id": 47,
+    "name": "Social Media Management Service",
+    "keywords": [
+      "smm",
+      "social media management",
+      "instagram management",
+      "facebook page",
+      "content management"
+    ],
+    "market_size_local": "PKR 2B+",
+    "startup_cost_min_pkr": 10000,
+    "startup_cost_max_pkr": 100000,
+    "competition_level": "High",
+    "success_rate_pct": 45,
+    "estimated_timeline": "1-3 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Content skills",
+      "Client results",
+      "Tool mastery"
+    ],
+    "common_failure_risks": [
+      "Low barriers",
+      "Client dependency"
+    ],
+    "description": "Managing social media accounts for businesses and brands"
+  },
+  {
+    "id": 48,
+    "name": "Water Refill / Delivery Service",
+    "keywords": [
+      "water delivery",
+      "water refill",
+      "mineral water",
+      "water supply",
+      "bottled water"
+    ],
+    "market_size_local": "PKR 5B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "Medium",
+    "success_rate_pct": 60,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Water quality",
+      "Delivery network",
+      "Trust"
+    ],
+    "common_failure_risks": [
+      "Logistics",
+      "Competition"
+    ],
+    "description": "Packaged drinking water delivery service for homes and offices"
+  },
+  {
+    "id": 49,
+    "name": "Cross-Border E-Commerce",
+    "keywords": [
+      "export",
+      "cross border",
+      "international selling",
+      "amazon fba",
+      "ebay"
+    ],
+    "market_size_local": "PKR 10B+",
+    "startup_cost_min_pkr": 200000,
+    "startup_cost_max_pkr": 1000000,
+    "competition_level": "High",
+    "success_rate_pct": 30,
+    "estimated_timeline": "3-9 months",
+    "risk_level": "High",
+    "key_success_factors": [
+      "Product research",
+      "Shipping logistics",
+      "Platform compliance"
+    ],
+    "common_failure_risks": [
+      "Returns",
+      "Customs",
+      "Exchange rates"
+    ],
+    "description": "Selling products internationally through Amazon, eBay, or own store"
+  },
+  {
+    "id": 50,
+    "name": "Personal Branding Coach",
+    "keywords": [
+      "personal branding",
+      "linkedIn coach",
+      "career coach",
+      "brand consultant",
+      "public speaker"
+    ],
+    "market_size_local": "PKR 500M+",
+    "startup_cost_min_pkr": 10000,
+    "startup_cost_max_pkr": 100000,
+    "competition_level": "Medium",
+    "success_rate_pct": 35,
+    "estimated_timeline": "2-4 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Personal reputation",
+      "Content quality",
+      "Network"
+    ],
+    "common_failure_risks": [
+      "Income stability",
+      "Saturation"
+    ],
+    "description": "Helping professionals build their personal brand online"
+  },
+  {
+    "id": 51,
+    "name": "Tea Stall (Premium Chai)",
+    "keywords": [
+      "tea stall",
+      "chai",
+      "premium tea",
+      "tea cafe",
+      "chai dhaba"
+    ],
+    "market_size_local": "PKR 1B+",
+    "startup_cost_min_pkr": 50000,
+    "startup_cost_max_pkr": 300000,
+    "competition_level": "Medium",
+    "success_rate_pct": 45,
+    "estimated_timeline": "1-3 months",
+    "risk_level": "Low",
+    "key_success_factors": [
+      "Location",
+      "Tea quality",
+      "Ambiance"
+    ],
+    "common_failure_risks": [
+      "Low margins",
+      "Staff reliability"
+    ],
+    "description": "Premium tea shop offering specialty teas and snacks"
+  }
+]
